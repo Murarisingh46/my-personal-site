@@ -30,6 +30,16 @@
 
     <section class="section" id="work" aria-labelledby="work-title">
       <h2 id="work-title">Selected <em>work.</em></h2>
+      <article class="migration" id="dezy-platform" aria-labelledby="platform-title">
+        <div><p class="kicker">CLINIC OPERATIONS</p><h3 id="platform-title">Dezy CRM</h3></div>
+        <div><p>On a two-engineer team, I designed and built the core operations platform and own the CRM in production. It gives sales, clinic and finance teams a shared record of each patient’s journey, from first enquiry through treatment and payment.</p>
+        <details><summary>How I consolidated the platform</summary><p>I moved millions of records from MongoDB and DynamoDB into PostgreSQL with zero downtime. Change data capture kept the systems in sync while I backfilled and reconciled the data.</p></details></div>
+      </article>
+      <article class="migration" id="smile-assessment" aria-labelledby="assessment-title">
+        <div><p class="kicker">PATIENT EXPERIENCE</p><h3 id="assessment-title">Smile Assessment</h3></div>
+        <div><p>Our team built Dezy’s online smile assessment. Patients share dental concerns and photos from home and receive a dental report with a personalised smile score.</p>
+        <a class="text-link" href="https://www.dezy.com/">Smile Health Test on Dezy</a></div>
+      </article>
       <article class="feature">
         <div>
           <p class="kicker">DEZY · PRODUCTION AI</p>
@@ -49,34 +59,12 @@
         </div>
         <dl class="metrics"><div><dt>Daily actions</dt><dd>1,500+</dd></div><div><dt>Staff using the assistant</dt><dd>200+</dd></div><div><dt>Permissioned tools</dt><dd>25+</dd></div></dl>
       </article>
-      <article class="migration" id="dezy-platform" aria-labelledby="platform-title">
-        <div>
-          <p class="kicker">DEZY · CLINIC OPERATIONS</p>
-          <h3 id="platform-title">The platform behind a clinic visit</h3>
-          <p>On a two-engineer team, I built the core platform that sales, clinic and finance staff use as a patient moves from an enquiry through treatment and payment.</p>
-        </div>
-        <dl class="workflows">
-          <dt>Lead routing and follow-up</dt>
-          <dd>I built parsers for eight ad campaign forms and rules for assigning each lead to an owner. Sales teams can transfer leads in bulk and track follow-ups in the CRM.</dd>
-          <dt>Appointments and treatment plans</dt>
-          <dd>I modelled patients, appointments and treatment plans, with permissions scoped to each clinic and approval flows for staff actions.</dd>
-          <dt>Payments and refunds</dt>
-          <dd>Finance teams reconcile payments in the CRM. I built the refund pipeline that connects it to Cashgram.</dd>
-          <dt>Patient communications</dt>
-          <dd>I built messaging pipelines that connect clinic workflows to Exotel, Gallabox and WhatsApp.</dd>
-        </dl>
-      </article>
-      <article class="migration">
-        <div><p class="kicker">DEZY · DATA INFRASTRUCTURE</p><h3>One database for clinic operations</h3></div>
-        <div><p>I consolidated patient, appointment and payment workflows onto PostgreSQL while the clinics kept operating. The migration backfilled millions of rows from MongoDB and DynamoDB with zero downtime.</p>
-        <details><summary>How the cutover worked</summary><p>I ran change data capture alongside the backfill, continuously reconciled the two systems and kept a single write-back path during the transition.</p></details></div>
-      </article>
     </section>
 
     <section class="section split" id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience<span>.</span></h2>
       <div class="entries">
-        <article><small>Oct 2025 – present</small><h3>Software Developer</h3><strong>Dezy (Smiles.ai)</strong><p>On a two-engineer team, I own the production CRM used by sales, clinical and finance staff. I built clinic-scoped permissions, payment reconciliation and lead-assignment workflows using NestJS, PostgreSQL and AWS.</p></article>
+        <article><small>Oct 2025 – present</small><h3>Software Developer</h3><strong>Dezy (Smiles.ai)</strong><p>On a two-engineer team, I own the production CRM used by sales, clinical and finance staff. I work across backend architecture, data migration and production delivery using NestJS, PostgreSQL and AWS.</p></article>
         <article><small>Dec 2023 – Sep 2025</small><h3>Software Engineer</h3><strong>Persistent Systems</strong><p>I built authenticated APIs, patient portals and provider dashboards for a US healthcare platform serving millions of patients. My work spanned PostgreSQL queries, React screens and CI/CD releases.</p></article>
         <article><small>Jan – Jun 2023</small><h3>Software Engineer Intern</h3><strong>Persistent Systems</strong><p>I developed reusable React components and integrated REST APIs before joining full time.</p></article>
       </div>
