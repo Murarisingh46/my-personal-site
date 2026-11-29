@@ -14,3 +14,22 @@ for (const button of stages) {
     description.textContent = explanations[Number(button.dataset.stage)];
   });
 }
+
+const themeSwitch = document.querySelector('.theme-switch');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+function applyTheme(light) {
+  document.documentElement.dataset.theme = light ? 'light' : 'dark';
+  themeSwitch.setAttribute('aria-checked', String(!light));
+  themeColor.content = light ? '#f8f7f2' : '#101918';
+}
+
+applyTheme(document.documentElement.dataset.theme === 'light');
+themeSwitch.hidden = false;
+themeSwitch.addEventListener('click', () => {
+  const light = document.documentElement.dataset.theme !== 'light';
+  applyTheme(light);
+  try {
+    localStorage.setItem('murari-theme', light ? 'light' : 'dark');
+  } catch {}
+});
